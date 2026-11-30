@@ -266,7 +266,7 @@
 <div id="backdrop" class="backdrop" hidden></div>
 <div id="sheet" class="sheet" role="dialog" aria-modal="true" hidden></div>
 
-<script src="spreads.js?v=202611041354"></script>
+<script src="spreads.js?v=202611301200"></script>
 <script>
 (function () {
   const LINEAGE_COLOR = { jewish: 'olive', christian: 'peach', muslim: 'teal', buddhist: 'blue', hindu: 'marigold', tao: 'sage', native: 'clay', other: 'lavender' };
@@ -275,7 +275,7 @@
   let spreads = [];      // newest first
   let current = null;    // date id
   let loaded = false;    // true once the store answered (or said no)
-  const ABOUT = "<p>one spread a day. two pages, two voices, one thing they're both looking at. sometimes they agree from different sides. sometimes they flat out disagree, and you get to hold both.</p><p>the voices come from all over. the bible, the buddha, the gita, the tao, the sufis, the people who were on this continent first. under the rules and the arguments, every tradition has people who went looking for the thing itself, and they come back sounding a lot alike.</p><p>you don't have to believe any of it. the zen people have a name for the way in, don't know mind. read it like you don't already know what it means.</p><p>an underlined word opens. the question at the bottom is the part to sit with, and the line under it is one to carry through the day. some days ram dass wanders in after the drawing and says his piece. he's the favorite around here. the people behind the spreads live in the whole forest, up at the top.</p>";
+  const ABOUT = "<p>one spread a day. it starts with something people actually go through. then what the old voices said about it, and the other side, because they never did all agree.</p><p>the voices come from all over. the bible, the buddha, the tao, the stoics, anybody who said something true about it. the words are theirs, with where to find them. nobody here gets words put in their mouth.</p><p>you don't have to believe any of it. the zen people have a name for the way in, don't know mind. read it like you don't already know what it means.</p><p>an underlined word opens. ram dass chimes in every day. he's the favorite around here. the question at the bottom is the part to sit with, and the line under it is one to carry through the day. the people behind the spreads live in the whole forest, up at the top.</p>";
 
   // --- helpers
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
