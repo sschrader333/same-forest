@@ -120,8 +120,9 @@
 
   /* spread */
   .spread { margin-top: 28px; }
-  .theme { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .04em; margin: 0 2px 14px 2px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; }
-  .theme .acts { display: flex; gap: 14px; }
+  .theme { margin: 6px 2px 20px 2px; }
+  .theme > span:first-child { display: block; font-family: var(--serif); font-size: clamp(1.7rem, 6.4vw, 2.5rem); font-weight: 500; line-height: 1.1; color: var(--ink); text-wrap: balance; max-width: 19em; }
+  .theme .acts { display: flex; gap: 14px; margin-top: 12px; font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .04em; }
   .copyme { font-family: var(--mono); font-size: 13px; word-break: break-all; user-select: all; -webkit-user-select: all; padding: 10px 12px; background: var(--paper-2); border-radius: 4px; }
   .about-link { font: inherit; letter-spacing: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
   .about-link:hover { color: var(--ink); }
@@ -266,7 +267,7 @@
 <div id="backdrop" class="backdrop" hidden></div>
 <div id="sheet" class="sheet" role="dialog" aria-modal="true" hidden></div>
 
-<script src="spreads.js?v=202611301200"></script>
+<script src="spreads.js?v=202611301300"></script>
 <script>
 (function () {
   const LINEAGE_COLOR = { jewish: 'olive', christian: 'peach', muslim: 'teal', buddhist: 'blue', hindu: 'marigold', tao: 'sage', native: 'clay', other: 'lavender' };
